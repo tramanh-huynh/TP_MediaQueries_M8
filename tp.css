@@ -1,0 +1,36 @@
+/****************************************************
+Mettre en place le CSS et les Media Queries pour :
+- Un écran desktop
+-L'impression
+****************************************************/
+
+@media screen and (min-width: 970px) {
+    main {
+        flex-direction: row-reverse;
+    }
+    .bandeau {
+        margin-bottom: 3%;
+    }
+    .publicite {
+        /*order: 1;*/
+        width: 20%;
+        margin: 2%;
+        height: 80%;
+    }
+    .bandeau h1 {
+        font-size: 5rem;
+    }
+    imageArticle {
+        width: 3vw;
+    }
+} 
+
+/*L'impression*/
+@media print {
+    .publicite {
+        display: none;
+    }
+    footer {
+        display: none;
+    }
+}
